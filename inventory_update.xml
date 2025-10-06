@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inventory>
+  <record product-id="51005">
+    <quantity>10</quantity>
+  </record>
+  <record product-id="51001">
+    <quantity>10</quantity>
+  </record>
+  <record product-id="51000">
+    <quantity>10</quantity>
+  </record>
+  <record product-id="51037">
+    <quantity>10</quantity>
+  </record>
+</inventory>
